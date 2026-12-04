@@ -4,6 +4,8 @@
 AUTHOR = "J.E."
 SITENAME = "Giving back to tech"
 SITEURL = "https://jentrialgo.github.io"
+SITEDESCRIPTION = "A blog about technology, software, and things I learn along the way."
+ROBOTS = "index, follow"
 
 PATH = "content"
 
@@ -40,15 +42,15 @@ RELATIVE_URLS = True
 
 THEME = "Flex"
 
-EXTRA_PATH_METADATA = {
-    "extra/custom.css": {"path": "static/custom.css"},
-}
+STATIC_PATHS = ["images", "extra"]
 
-CUSTOM_CSS = "static/custom.css"
+EXTRA_PATH_METADATA = {
+    "extra/robots.txt": {"path": "robots.txt"},
+}
 
 MAIN_MENU = True
 MENUITEMS = [
-    ("About", "./pages/about.html#about"),
+    ("About", "/pages/about.html#about"),
     ("Tags", "/tags.html"),
 ]
 
@@ -56,9 +58,25 @@ DISPLAY_PAGES_ON_MENU = False
 DEFAULT_PAGINATION = 5
 SUMMARY_MAX_LENGTH = 175
 
-SITELOGO = "images/profile.jpg"
+SITELOGO = SITEURL + "/images/profile.jpg"
 SITETITLE = "Giving back to tech"
 
 REL_CANONICAL = True
+
+PLUGINS = ["pelican.plugins.sitemap"]
+
+SITEMAP = {
+    "format": "xml",
+    "priorities": {
+        "articles": 0.7,
+        "indexes": 0.5,
+        "pages": 0.6,
+    },
+    "changefreqs": {
+        "articles": "monthly",
+        "indexes": "daily",
+        "pages": "monthly",
+    },
+}
 
 ARCHIVES_SAVE_AS = "archives.html"

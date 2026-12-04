@@ -14,7 +14,7 @@ OUTPUTDIR = os.path.join(BASEDIR, "output")
 CONFFILE = os.path.join(BASEDIR, "pelicanconf.py")
 PUBLISHCONF = os.path.join(BASEDIR, "publishconf.py")
 
-GITHUB_PAGES_BRANCH = "main"
+GITHUB_PAGES_BRANCH = "gh-pages"
 
 def run(cmd, cwd=None):
     print(f"> {cmd}")
