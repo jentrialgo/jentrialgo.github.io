@@ -10,7 +10,7 @@ thought it would be a nice challenge to try to do it with Python.
 
 The waveform looked like this:
 
-![Waveform with clicks](images/2023-05-23-waveform.png)
+![Waveform with clicks](/images/2023-05-23-waveform.png)
 
 I did it using the [pydub](https://github.com/jiaaro/pydub) package. The basic
 idea is detecting the clicks and replacing them with the previous sample. I
@@ -28,7 +28,7 @@ the width of the clicks to avoid removing too much audio.
 
 The result was pretty good. The waveform looked like this:
 
-![Waveform without clicks](images/2023-05-23-waveform-declicked.png)
+![Waveform without clicks](/images/2023-05-23-waveform-declicked.png)
 
 And the audio sounded much better. It was not perfect, but it was good enough.
 
