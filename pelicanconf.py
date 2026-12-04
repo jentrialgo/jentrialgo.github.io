@@ -8,6 +8,7 @@ SITEDESCRIPTION = "A blog about technology, software, and things I learn along t
 ROBOTS = "index, follow"
 
 PATH = "content"
+ARTICLE_EXCLUDES = ["extra"]
 
 TIMEZONE = "Europe/Madrid"
 
