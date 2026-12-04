@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jentrialgo.github.io/sitemap.xml

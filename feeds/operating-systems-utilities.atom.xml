@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Giving back to tech - Operating Systems, Utilities</title><link href="https://jentrialgo.github.io/" rel="alternate"></link><link href="https://jentrialgo.github.io/feeds/operating-systems-utilities.atom.xml" rel="self"></link><id>https://jentrialgo.github.io/</id><updated>2026-12-04T12:00:00+01:00</updated><entry><title>Rustyfiles: my new favorite Windows file manager</title><link href="https://jentrialgo.github.io/rustyfiles-my-new-favorite-windows-file-manager.html" rel="alternate"></link><published>2026-12-04T12:00:00+01:00</published><updated>2026-12-04T12:00:00+01:00</updated><author><name>J.E.</name></author><id>tag:jentrialgo.github.io,2026-12-04:/rustyfiles-my-new-favorite-windows-file-manager.html</id><content type="html">&lt;p&gt;I've found a new favorite file manager for Windows called &lt;a href="https://rustyfiles.com/"&gt;rustyfiles&lt;/a&gt;. It's a lightweight, fast, and efficient file manager that is built using the Rust programming language. The interface is clean and intuitive, making it easy to navigate through files and folders. Features I like:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Split view to have two folders open at the same time.&lt;/li&gt;
+&lt;li&gt;File previews for images, text files, and more.&lt;/li&gt;
+&lt;li&gt;A built-in fast search function that allows you to quickly find files and folders and I think it's going to make me abandon the also excelent &lt;a href="https://www.voidtools.com/"&gt;Everything&lt;/a&gt; search tool.&lt;/li&gt;
+&lt;li&gt;An optional dock that replaces Windows task bar. It's experimental and I've run into some issues with multiple monitors, but it's very nice.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It's created with AI, but it isn't slop. &lt;/p&gt;</content><category term="Operating Systems, Utilities"></category><category term="Operating Systems"></category><category term="Utilities"></category></entry><entry><title>Utilities to explore</title><link href="https://jentrialgo.github.io/utilities-to-explore.html" rel="alternate"></link><published>2026-10-31T12:00:00+01:00</published><updated>2026-10-31T12:00:00+01:00</updated><author><name>J.E.</name></author><id>tag:jentrialgo.github.io,2026-10-31:/utilities-to-explore.html</id><content type="html">&lt;p&gt;Some utilities that I've discovered today in this &lt;a href="https://www.reddit.com/r/software/comments/1ximie7/comment/19rur7h99890g/?utm_source=share&amp;amp;utm_medium=web3x&amp;amp;utm_name=web3xcss&amp;amp;utm_term=1&amp;amp;utm_content=share_button"&gt;reddit post&lt;/a&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href="https://github.com/Regncreative/PulseDiagnostics"&gt;Pulse Diagnostics&lt;/a&gt;: a tool to show information about Windows. Nice-looking UI. It includes a simple view to see the Windows log and the list of drivers.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href="https://github.com/replicaro"&gt;Replicaro&lt;/a&gt;: a backup tool.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href="https://github.com/zhugecaomao/ALTRun"&gt;AltRun&lt;/a&gt;: a launcher for Windows. Paires well with the amazing &lt;a href="https://www.voidtools.com/es-es/"&gt;Everyghing&lt;/a&gt; search tool, which is, by far, the best search tool for Windows. It is fast and lightweight.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content><category term="Operating Systems, Utilities"></category><category term="Operating Systems"></category><category term="Utilities"></category></entry></feed>
