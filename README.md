@@ -10,7 +10,7 @@ explains how to set up the blog and use GitHub Pages for hosting.
 
 ### Prerequisites
 
-- Python 3.x
+- Python 3.12 (also used by the publishing workflow)
 - Pelican
 - ghp-import (for publishing to GitHub Pages)
 
