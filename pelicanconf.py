@@ -46,6 +46,9 @@ STATIC_PATHS = ["images", "extra"]
 
 EXTRA_PATH_METADATA = {
     "extra/robots.txt": {"path": "robots.txt"},
+    "extra/google0bf125ca9dffb4bd.html": {
+        "path": "google0bf125ca9dffb4bd.html",
+    },
 }
 
 MAIN_MENU = True
